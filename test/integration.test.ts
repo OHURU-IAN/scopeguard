@@ -20,7 +20,7 @@ const projectCtx = (accountId = "acc-ian") => ({ context: { accountId, extension
 beforeEach(async () => {
   resetFake();
   addIssue({ key: "SAV-1", summary: "M-Pesa checkout failing", description: "Payment failures at checkout since Friday", priority: "High", created: new Date(Date.now() - 7 * 3600_000).toISOString(), worklogs: [{ started: new Date().toISOString(), timeSpentSeconds: 5 * 3600 }] });
-  addIssue({ key: "SAV-2", summary: "Build an Android app for ordering", description: "Customers want a mobile app", priority: "Medium" });
+  addIssue({ key: "SAV-2", summary: "Build an Android app for ordering", description: "Customers want a mobile app", priority: "Medium", created: new Date(Date.now() - 3600_000).toISOString() });
   addIssue({ key: "SAV-3", summary: "Fix typo on about page", description: "Bug fix", priority: "Low", resolutiondate: "2026-11-02T09:00:00Z" });
 });
 
